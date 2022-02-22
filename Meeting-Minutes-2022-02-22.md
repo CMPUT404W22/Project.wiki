@@ -1,11 +1,4 @@
-## Separation of Tasks
-Kerry: All the Authentification, make the database (today), extend user interface into author
-Anita:
-Celina:
-Junyao:
-Linrui:
-
-## To Do
+## Action Items
 * Database setup (Kerry)
 
 * Need API for add, modify, delete author (Kerry)
