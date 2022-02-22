@@ -18,7 +18,7 @@ Linrui:
 
 * Notifications should be generated automatically when like or comment is made --> need interface to add and delete notification (Junyao and Linrui)
 
-* Images are part of the post. If post is an image, then have to add that to the blob containers 
+* Images are part of the post. If post is an image, then have to add that to the blob containers (Junyao and Linrui)
 
 * API for someone to follow and unfollow (Anita and Celina)
 
