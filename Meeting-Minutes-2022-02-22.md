@@ -1,11 +1,11 @@
-# Separation of Tasks
+## Separation of Tasks
 Kerry: All the Authentification, make the database (today), extend user interface into author
 Anita:
 Celina:
 Junyao:
 Linrui:
 
-# TO DO
+## To Do
 Need API and enpoints to add, delete, modify post
 Need API to like and unlike
 API to add, delete comments
