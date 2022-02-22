@@ -6,16 +6,20 @@ Junyao:
 Linrui:
 
 ## To Do
-Need API and enpoints to add, delete, modify post
+* Database setup
 
-Need API to like and unlike
+* Need API for add, modify, delete author
 
-API to add, delete comments
+* Need API and enpoints to add, delete, modify post
 
-Notifications should be generated automatically when like or comment is made --> need interface to add and delete notification
+* Need API to like and unlike
 
-Images are part of the post. If post is an image, then have to add that to the blob containers
+* API to add, delete and modify comments
 
-API for someone to follow and unfollow
+* Notifications should be generated automatically when like or comment is made --> need interface to add and delete notification
 
-API to get followers, friends, and following
+* Images are part of the post. If post is an image, then have to add that to the blob containers
+
+* API for someone to follow and unfollow
+
+* API to get followers, friends, and following
