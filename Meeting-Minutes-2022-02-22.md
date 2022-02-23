@@ -1,3 +1,5 @@
+Attendees: Anita, Celina, Junyao, Kerry, Linrui
+
 ## Action Items
 * Database setup (Kerry)
 
