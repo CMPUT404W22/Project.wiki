@@ -1,7 +1,7 @@
 Attendees: Anita, Celina, Junyao, Kerry, Linrui
 
 ## Action Items
-* Database setup (Kerry)
+* Database setup (Kerry) COMPLETED
 
 * Need API for add, modify, delete author (Kerry)
 
