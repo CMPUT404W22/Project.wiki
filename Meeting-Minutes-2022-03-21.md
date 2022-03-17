@@ -1,0 +1,1 @@
+Question for TA: in the likes and inbox specs, there is an inbox and inbox/, which one should we follow or implement both?
