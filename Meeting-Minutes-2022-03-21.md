@@ -1,1 +1,1 @@
-Question for TA: in the likes and inbox specs, there is an inbox and inbox/, which one should we follow or implement both?
+Question for TA: in the likes and inbox specs, there is an inbox and inbox/, which one should we follow or implement both? Also for the comment likes api, when it says author id's post post id then we are returning for the author, all the likes on a certain post, not necessarily a post that they wrote.
