@@ -1,1 +1,2 @@
 Question for TA: in the likes and inbox specs, there is an inbox and inbox/, which one should we follow or implement both?
+Question for Celina: is the person who likes the post id being recorded and where?
