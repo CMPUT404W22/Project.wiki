@@ -1,5 +1,5 @@
-Email Hindle about Team 11's potential dissolution.
-Celina: Finishes the inbox 
-Anita: creates follower front end and following back end by Sunday
-Junyao: creates remote following
-Kerry: finishes everything with the tests
+* Email Hindle about Team 11's potential dissolution.
+* Celina: Finishes the inbox 
+* Anita: creates follower front end and following back end by Sunday. After Sunday, make test for checking update post
+* Junyao: creates remote following
+* Kerry: finishes everything with the tests
